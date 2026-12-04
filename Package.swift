@@ -15,7 +15,7 @@ let package = Package(
     ],
     targets: [
         .binaryTarget(name: "FluctSDK",
-                      url: "https://github.com/voyagegroup/FluctSDK-iOS-Swift-Package/releases/download/6.45.1/FluctSDK.xcframework.zip", checksum: "e2479eba5a47e5b0c82b8976da1b918384a06a5cf208050b5e8dc181d45418c5"),
+                      url: "https://github.com/voyagegroup/FluctSDK-iOS-Swift-Package/releases/download/6.46.0/FluctSDK.xcframework.zip", checksum: "92badee1dfd5c139415bd2a2a196ffe3f419d0ae43d1f847a2cee19253abe07b"),
         .target(
             name: "FluctSDKResources",
             dependencies: [
